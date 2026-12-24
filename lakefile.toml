@@ -9,7 +9,7 @@ rev = "v4.35.0"
 
 [[lean_lib]]
 name = "Theorem12"
-srcDir = "Proofs"
+srcDir = "."
 roots = [
   "ErdosAudit", "DirectedCycle", "Statement", "Atom", "Coupling",
   "Transfer", "Paths", "Small", "Large", "Conclusion",
