@@ -1,0 +1,30 @@
+name = "ErdosCheck"
+version = "1.1.0"
+defaultTargets = ["Theorem12"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Theorem12"
+srcDir = "Proofs"
+roots = [
+  "ErdosAudit", "DirectedCycle", "Statement", "Atom", "Coupling",
+  "Transfer", "Paths", "Small", "Large", "Conclusion",
+  "Penalty", "Reduction", "Concentration", "Markov", "Edit",
+  "Frontier", "Short", "Thermal", "Interpolation", "Sprinkle",
+  "Assembly", "Segments", "Splice", "Cross", "Connect",
+  "Russo", "Response", "Thinning", "Recursion", "Split",
+  "Entropy", "Cold", "Heat", "Compact", "Partition",
+  "MainResult", "TwoRoots", "LocalLimit", "Root", "Degree",
+  "PackLower", "Longest", "Component", "Decompose", "Slots",
+  "Enumerate", "Ground", "PartitionSum", "Extension", "RootMax",
+  "RootEvent", "BranchCost", "RootBounds", "UniformRoot", "PoissonPass",
+  "WeakRoot", "ZeroTemp", "MessageBounds", "TreeReduction", "Influence",
+  "RecStep", "Shape", "Kernel", "Isolate", "Star",
+  "Forest", "PairBound", "Canonical", "Exposure", "Frequency",
+  "Explore", "Pattern", "TreeLaw", "TestLower", "PairLaw",
+  "Average", "JointLimit", "AllTests", "FixedLaw", "Theorem12",
+]
